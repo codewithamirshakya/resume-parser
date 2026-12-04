@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <title>{{ title }}</title>
+    <style>
+        body { margin: 0; }
+    </style>
+</head>
+<body>
+    <!-- Not `api-reference`: Scalar mounts an empty app of its own on an element with that id. -->
+    <div id="docs"></div>
+    <script src="https://cdn.jsdelivr.net/npm/@scalar/api-reference@1.86.2"></script>
+    <script>
+        Scalar.createApiReference('#docs', {
+            // One named source: Scalar applies these options to a document only when it can find it by its slug...
+            sources: [{ url: {{ document_url_js }}, slug: 'api', title: {{ title_js }} }],
+            metaData: { title: {{ title_js }} },
+            layout: 'modern',
+            theme: 'default',
+            defaultHttpClient: { targetKey: 'shell', clientKey: 'curl' },
+            hideDownloadButton: false,
+            showSidebar: true,
+            // Search endpoints, descriptions, parameters and schemas from the sidebar, or with ⌘K / Ctrl+K...
+            searchHotKey: 'k',
+            withDefaultFonts: true,
+            persistAuth: true,
+            // No toolbar, deploy offer or AI chat: this page is the API's documentation and nothing else...
+            showDeveloperTools: 'never',
+            agent: { disabled: true },
+            // The sidebar's "Open API Client" links to client.scalar.com with this document's URL; "Test Request" stays...
+            hideClientButton: true,
+        })
+    </script>
+</body>
+</html>

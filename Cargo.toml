@@ -9,7 +9,11 @@ publish = false
 [lib]
 name = "app"
 
+[workspace]
+members = ["crates/api-docs"]
+
 [dependencies]
+api-docs = { path = "crates/api-docs" }
 base64 = "0.22"
 hex = "0.4"
 laravel-rust = { version = "0.2", features = ["database-sqlite", "redis", "sqs"] }

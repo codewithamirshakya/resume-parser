@@ -5,5 +5,8 @@ use std::process::ExitCode;
 static GLOBAL: mimalloc::MiMalloc = mimalloc::MiMalloc;
 
 fn main() -> ExitCode {
-    app::configure().run()
+    let app = app::create();
+    api_docs::remember_routes(&app);
+
+    app.run()
 }

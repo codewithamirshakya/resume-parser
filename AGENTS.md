@@ -16,6 +16,7 @@ This is a Laravel for Rust API application: it parses uploaded CVs/resumes (`POS
 - `src/console/` — Console commands.
 - `database/migrations/` — SQL migrations.
 - `tests/` — Feature and direct component tests (`#[laravel::test]`).
+- `crates/api-docs/` — The OpenAPI generator behind `/docs/api`: it reads handlers' doc comments, input structs and return types, so keep those accurate.
 
 ## Commands
 
