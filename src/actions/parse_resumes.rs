@@ -14,8 +14,9 @@ use crate::services::ai_usage::{self, Success};
 use crate::services::resume_agent::{self, AGENT, AgentError, Answer, Document};
 use crate::support::resumes::{self, Parsed};
 
-pub const PROMPT: &str =
-    "添付された履歴書・職務経歴書を読み取り、候補者情報を抽出してください。氏名は必ずふりがな欄と照合すること。";
+/// The request sent with the resumes, edited in its own file. A change is picked up at the next build, and a change
+/// also misses the cached answers, since the prompt is part of their hash.
+pub const PROMPT: &str = include_str!("../../resources/prompts/resume-parse-request.md").trim_ascii();
 
 /// The resume agent could not read the resume: no provider configured, every provider failed, or the answer did not
 /// fit the schema. The candidate can still fill the form in by hand, so this is a 502, never a 500.

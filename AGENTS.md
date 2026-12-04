@@ -8,7 +8,9 @@ This is a Laravel for Rust API application: it parses uploaded CVs/resumes (`POS
 - `src/routes/api.rs` — API route definitions.
 - `src/http/handlers/` — Request handlers organized by resource.
 - `src/actions/`, `src/services/`, `src/support/` — Resume parsing, the AI agent, and answer normalisation.
-- `resources/prompts/`, `resources/schemas/` — The resume agent's prompt and JSON schema.
+- `resources/prompts/resume-intelligence-agent.md` — The resume agent's system instructions.
+- `resources/prompts/resume-parse-request.md` — The request sent with the uploaded resumes.
+- `resources/schemas/resume-intelligence-agent.json` — The JSON schema the answer must fit.
 - `src/models/` — Database models and factories.
 - `src/config/` — Application configuration structs.
 - `src/console/` — Console commands.
