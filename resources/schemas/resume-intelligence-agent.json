@@ -1,0 +1,725 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "last_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "first_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "last_name_kana": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "first_name_kana": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "full_name": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "full_name_kana": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "email": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "phone": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "birth_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "gender": {
+      "enum": [
+        "male",
+        "female",
+        "other"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "current_prefecture": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "current_address": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "nationality": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "country": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "current_address_type": {
+      "enum": [
+        "domestic",
+        "overseas"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "residence_status_type": {
+      "enum": [
+        "technology_humanities_international_services",
+        "specified_skilled_worker",
+        "specified_skilled_worker_two",
+        "specified_activity_46",
+        "technical_intern_training",
+        "caregiver",
+        "intra_company_transferee",
+        "business_management",
+        "skilled_worker",
+        "entertainer",
+        "education",
+        "research_medical",
+        "artist",
+        "religious_activities",
+        "journalism",
+        "law",
+        "accounting",
+        "professor",
+        "development_employment",
+        "no_status_of_residence",
+        "permanent_resident",
+        "study_abroad",
+        "long_term_resident",
+        "other_resident"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "residence_status_expiry_date": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "japanese_language_qualification": {
+      "enum": [
+        "n1",
+        "n2",
+        "n3",
+        "n4",
+        "n5",
+        "jft_basic_a1",
+        "jft_basic_a2",
+        "other",
+        "not_taking_exam",
+        "no_pass_history"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "specified_skilled_worker_field": {
+      "enum": [
+        "caregiving",
+        "food_service",
+        "hospitality",
+        "food_manufacturing",
+        "auto_maintenance",
+        "aviation",
+        "agriculture",
+        "building_cleaning",
+        "industrial_manufacturing",
+        "construction",
+        "shipbuilding_marine",
+        "fishery",
+        "automobile_transportation",
+        "railway",
+        "forestry",
+        "lumber_industry"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "specified_skills_evaluation_exam": {
+      "enum": [
+        "pass",
+        "not_taken_fail"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "nursing_japanese_evaluation_exam": {
+      "enum": [
+        "pass",
+        "not_taken_fail"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "japanese_skills": {
+      "enum": [
+        "native_level",
+        "superior",
+        "intermediate",
+        "primary"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "english_skills": {
+      "enum": [
+        "native_level",
+        "superior",
+        "intermediate",
+        "primary"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "chinese_skills": {
+      "enum": [
+        "native_level",
+        "superior",
+        "intermediate",
+        "primary"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "toeic": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "toefl": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "other_languages": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "months_in_japan": {
+      "description": "Months from the earliest dated enrolment or employment at an institution located in Japan to the document date. Stated dates only; null when none can be dated.",
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "japanese_education_months": {
+      "description": "Months enrolled at a 日本語学校 or a Japanese-medium school. Evidence of Japanese study; never a substitute for a JLPT level.",
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "missing_for_screening": {
+      "description": "Fields the documents genuinely do not contain, so a null can be told apart from a failed extraction. List only what a screener would need and the papers do not state.",
+      "items": {
+        "enum": [
+          "nationality",
+          "residence_status",
+          "jlpt",
+          "japanese_level",
+          "gender",
+          "birth_date"
+        ],
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "postal_code": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "address_details": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "nearest_station": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "spouse": {
+      "enum": [
+        "Y",
+        "N"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "phone_secondary": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "academic_background": {
+      "enum": [
+        "junior_high_school_graduate",
+        "high_school",
+        "junior_college_technical_school",
+        "university",
+        "graduate_school"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "literature_and_science_classification": {
+      "enum": [
+        "humanities",
+        "science",
+        "other"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "educational_background_details": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "current_employment_type": {
+      "enum": [
+        "FullTime",
+        "Contract",
+        "Outsourcing",
+        "Other",
+        "TempAllowed",
+        "NoWorkExperience"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "years_of_industry_experience": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "no_of_company_change": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "has_construction_qualification": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "years_of_job_type_experience": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "job_summary": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "desired_position": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "desired_annual_income": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "relocation": {
+      "enum": [
+        "yes",
+        "no",
+        "either"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "current_employment_status": {
+      "enum": [
+        "employed",
+        "unemployed",
+        "no_employment_experience"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "current_company": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "current_position": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "years_of_experience": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "education_history": {
+      "items": {
+        "properties": {
+          "school": {
+            "type": "string"
+          },
+          "faculty": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "start_year": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "end_year": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "status": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "school",
+          "faculty",
+          "start_year",
+          "end_year",
+          "status"
+        ],
+        "additionalProperties": false
+      },
+      "type": "array"
+    },
+    "work_history": {
+      "items": {
+        "properties": {
+          "company": {
+            "type": "string"
+          },
+          "position": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "start_year": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "end_year": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "start_month": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "end_month": {
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "description": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "employment_type": {
+            "enum": [
+              "FullTime",
+              "Contract",
+              "Outsourcing",
+              "Other",
+              "TempAllowed",
+              "NoWorkExperience"
+            ],
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "job_type_id": {
+            "description": "pb_job_types.job_type_id for this role: 8=ITエンジニア, 11=建築・土木技術職, etc. See the prompt for the full list.",
+            "type": [
+              "integer",
+              "null"
+            ]
+          },
+          "overlapped_study": {
+            "description": "True when this role ran while the candidate was enrolled in education_history. Date arithmetic only; null when either set of dates is missing.",
+            "type": [
+              "boolean",
+              "null"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "company",
+          "position",
+          "start_year",
+          "end_year",
+          "start_month",
+          "end_month",
+          "description",
+          "employment_type",
+          "job_type_id",
+          "overlapped_study"
+        ],
+        "additionalProperties": false
+      },
+      "type": "array"
+    },
+    "skills": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "certifications": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "languages": {
+      "items": {
+        "properties": {
+          "language": {
+            "type": "string"
+          },
+          "level": {
+            "type": [
+              "string",
+              "null"
+            ]
+          }
+        },
+        "type": "object",
+        "required": [
+          "language",
+          "level"
+        ],
+        "additionalProperties": false
+      },
+      "type": "array"
+    },
+    "current_year_salary": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "desired_salary_min": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "desired_salary_max": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "desired_work_style": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "desired_job_change_timing": {
+      "enum": [
+        "immediately",
+        "within_3_months",
+        "within_6_months",
+        "undecided"
+      ],
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "self_promotion": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "parse_confidence": {
+      "minimum": 0,
+      "maximum": 1,
+      "type": "number"
+    }
+  },
+  "type": "object",
+  "required": [
+    "last_name",
+    "first_name",
+    "last_name_kana",
+    "first_name_kana",
+    "full_name",
+    "full_name_kana",
+    "email",
+    "phone",
+    "birth_date",
+    "gender",
+    "current_prefecture",
+    "current_address",
+    "nationality",
+    "country",
+    "current_address_type",
+    "residence_status_type",
+    "residence_status_expiry_date",
+    "japanese_language_qualification",
+    "specified_skilled_worker_field",
+    "specified_skills_evaluation_exam",
+    "nursing_japanese_evaluation_exam",
+    "japanese_skills",
+    "english_skills",
+    "chinese_skills",
+    "toeic",
+    "toefl",
+    "other_languages",
+    "months_in_japan",
+    "japanese_education_months",
+    "missing_for_screening",
+    "postal_code",
+    "address_details",
+    "nearest_station",
+    "spouse",
+    "phone_secondary",
+    "academic_background",
+    "literature_and_science_classification",
+    "educational_background_details",
+    "current_employment_type",
+    "years_of_industry_experience",
+    "no_of_company_change",
+    "has_construction_qualification",
+    "years_of_job_type_experience",
+    "job_summary",
+    "desired_position",
+    "desired_annual_income",
+    "relocation",
+    "current_employment_status",
+    "current_company",
+    "current_position",
+    "years_of_experience",
+    "education_history",
+    "work_history",
+    "skills",
+    "certifications",
+    "languages",
+    "current_year_salary",
+    "desired_salary_min",
+    "desired_salary_max",
+    "desired_work_style",
+    "desired_job_change_timing",
+    "self_promotion",
+    "parse_confidence"
+  ]
+}
