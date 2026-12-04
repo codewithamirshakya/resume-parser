@@ -1,0 +1,16 @@
+{
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "dev": "concurrently --kill-others --names server,queue --prefix-colors blue,green \"npm run dev:server\" \"npm run dev:queue\"",
+        "dev:server": "nodemon --watch src --watch crates --watch resources --watch database/migrations --watch database/schema --watch Cargo.toml --watch Cargo.lock --watch .env --ext rs,sql,toml,lock,env,md,json,html --delay 300ms --signal SIGTERM --exec \"cargo run\"",
+        "dev:queue": "nodemon --watch src --watch crates --watch resources --watch database/migrations --watch database/schema --watch Cargo.toml --watch Cargo.lock --watch .env --ext rs,sql,toml,lock,env,md,json,html --delay 300ms --signal SIGTERM --exec \"cargo run --quiet -- queue:work\""
+    },
+    "devDependencies": {
+        "concurrently": "^10.0.6",
+        "nodemon": "3.1.11"
+    },
+    "engines": {
+        "node": "^22.18.0 || ^24.11.0 || >=26.0.0"
+    }
+}
