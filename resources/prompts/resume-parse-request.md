@@ -1,1 +1,1 @@
-添付された履歴書・職務経歴書を読み取り、候補者情報を抽出してください。氏名は必ずふりがな欄と照合すること。
+Read the attached 履歴書 (rirekisho) and 職務経歴書 (shokumu keirekisho) and extract the candidate's information. Always check the name against the furigana (ふりがな) field.

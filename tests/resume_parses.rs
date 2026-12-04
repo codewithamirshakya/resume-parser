@@ -119,7 +119,7 @@ async fn resumes_are_read_in_one_prompt_and_answered_as_normal_applys_answers(ap
             && data["generation_config"]["temperature"] == 0
             && data["system_instruction"]
                 .as_str()
-                .is_some_and(|prompt| prompt.contains("履歴書"))
+                .is_some_and(|prompt| prompt.starts_with("You are a deterministic extraction engine"))
             && content[0]["text"] == PROMPT
             && content.as_array().is_some_and(|blocks| blocks.len() == 3)
             && content[1]["type"] == "document"

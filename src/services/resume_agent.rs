@@ -1,5 +1,5 @@
 //! Reads a 履歴書 / 職務経歴書 into structured candidate data: jobins-api's ResumeIntelligenceAgent, with the same
-//! schema, the same prompt and the same provider failover, sent as Laravel AI's Gemini and OpenRouter gateways do.
+//! schema, its prompt (in English) and the same provider failover, sent as Laravel AI's Gemini and OpenRouter gateways do.
 
 use std::sync::LazyLock;
 use std::time::Duration;
