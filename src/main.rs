@@ -6,7 +6,7 @@ static GLOBAL: mimalloc::MiMalloc = mimalloc::MiMalloc;
 
 fn main() -> ExitCode {
     let app = app::create();
-    api_docs::remember_routes(&app);
+    laravel_api_docs::remember_routes(&app);
 
     app.run()
 }

@@ -8,12 +8,12 @@
 //! ```ignore
 //! // src/app.rs
 //! .with_providers(|providers| {
-//!     providers.add(api_docs::ApiDocsServiceProvider);
+//!     providers.add(laravel_api_docs::ApiDocsServiceProvider);
 //! })
 //!
 //! // src/main.rs
 //! let app = app::create();
-//! api_docs::remember_routes(&app);
+//! laravel_api_docs::remember_routes(&app);
 //! app.run()
 //! ```
 //!
@@ -158,7 +158,7 @@ pub async fn document(docs: Section<ApiDocs>) -> laravel::Result<Json<Value>> {
     let Some(routes) = ROUTES.get() else {
         return Err(laravel::abort_with(
             503,
-            "The API documentation needs the routes: call `api_docs::remember_routes(&app)` in `src/main.rs`.",
+            "The API documentation needs the routes: call `laravel_api_docs::remember_routes(&app)` in `src/main.rs`.",
         ));
     };
 

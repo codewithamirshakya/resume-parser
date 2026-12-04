@@ -1,6 +1,6 @@
 use std::path::Path;
 
-use api_docs::{Route, generate_from};
+use laravel_api_docs::{Route, generate_from};
 use serde_json::{Value, json};
 
 fn route(methods: &[&str], uri: &str, handler: &str, middleware: &[&str]) -> Route {

@@ -10,7 +10,7 @@ Answers are kept in `resume_parse_results` under the files' SHA-256 for `AI_RESU
 
 ## API documentation
 
-`crates/api-docs` documents the API as OpenAPI 3.1 without annotations, by reading the route table and each handler's source: its validated input and `#[validate(..)]` rules, the `Json` and `json!` bodies it returns, its error type's status, the responses of its middleware, and the doc comments. In the `local` environment it is at `/docs/api` (the document at `/docs/api.json`); set `API_DOCS_ENABLED` to serve it elsewhere. The page is [Scalar](https://scalar.com), with search (⌘K) and a request client that uploads files; `API_DOCS_UI=stoplight` uses Stoplight Elements instead. Set `API_DOCS_TITLE` to name the API. `laravel api-docs:export` writes the document to `api.json`.
+`crates/laravel-api-docs` documents the API as OpenAPI 3.1 without annotations, by reading the route table and each handler's source: its validated input and `#[validate(..)]` rules, the `Json` and `json!` bodies it returns, its error type's status, the responses of its middleware, and the doc comments. In the `local` environment it is at `/docs/api` (the document at `/docs/api.json`); set `API_DOCS_ENABLED` to serve it elsewhere. The page is [Scalar](https://scalar.com), with search (⌘K) and a request client that uploads files; `API_DOCS_UI=stoplight` uses Stoplight Elements instead. Set `API_DOCS_TITLE` to name the API. `laravel api-docs:export` writes the document to `api.json`.
 
 ## Setup
 

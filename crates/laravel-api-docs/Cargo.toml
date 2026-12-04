@@ -1,10 +1,15 @@
 [package]
-name = "api-docs"
+name = "laravel-api-docs"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
-publish = false
 description = "OpenAPI documentation for Laravel for Rust applications, read from their routes and source: no annotations."
+license = "MIT"
+readme = "README.md"
+repository = "https://github.com/codewithamirshakya/api-documentation"
+keywords = ["laravel", "openapi", "documentation", "swagger", "api"]
+categories = ["web-programming::http-server", "development-tools"]
+include = ["src/**", "resources/**", "tests/**", "Cargo.toml", "README.md", "LICENSE"]
 
 [dependencies]
 laravel-rust = { version = "0.2", default-features = false }

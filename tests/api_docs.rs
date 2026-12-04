@@ -2,7 +2,7 @@ use laravel::testing::prelude::*;
 
 fn with_docs() -> Application {
     let app = app::testing::configure().with_env("API_DOCS_ENABLED", "true").create();
-    api_docs::remember_routes(&app);
+    laravel_api_docs::remember_routes(&app);
 
     app
 }
